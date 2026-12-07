@@ -1,6 +1,6 @@
 # 🚲 Maven Cycles — Sales & Profitability Power BI Dashboard
 
-[[Live Dashboard](https://siddesh3108.github.io/maven-cycles-powerbi-dashboard/)
+[Live Dashboard](https://siddesh3108.github.io/maven-cycles-powerbi-dashboard/)
 
 An interactive, multi-page business intelligence dashboard built in **Microsoft Power BI** to analyze sales performance, profitability, regional trends, and product-level metrics for **Maven Cycles** (January 2020 – June 2020).
 
